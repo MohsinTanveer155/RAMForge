@@ -1,0 +1,6 @@
+PyQt6>=6.6,<7
+numpy>=1.26,<3
+psutil>=5.9,<8
+matplotlib>=3.8,<4
+Pillow>=10,<14
+# The assignment permits PyQt6 or CustomTkinter. This app uses PyQt6.
